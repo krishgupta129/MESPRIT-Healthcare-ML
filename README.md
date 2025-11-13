@@ -1,4 +1,4 @@
-# MESPRIT-Healthcare-ML
+# MESPRIT-Healthcare-ML (MESPRIT:- Medical Evaluation System for Patient Risks, Insight & Triage)
 AI-powered healthcare decision support system with 5 ML models for disease prediction, readmission risk, cost estimation, mortality scoring, and KTAS triage
 Overview
 MESPRIT is a Flask-based web application that integrates multiple machine learning models to assist healthcare professionals in making informed clinical decisions. The system includes user authentication, prediction history tracking, and five specialized predictive modules.
